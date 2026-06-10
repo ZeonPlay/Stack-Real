@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Stack Tower Challenge</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- ===== LAYAR START ===== -->
+        <div id="start-screen">
+            <div class="start-inner">
+                <h1 class="game-title">STACK TOWER</h1>
+                <p class="game-subtitle">CHALLENGE</p>
+                <div class="start-instructions">
+                    <p>🖱️ <strong>Klik Kiri</strong> / <strong>SPACE</strong> — Jatuhkan balok</p>
+                    <p>🖱️ <strong>Klik Kanan Tahan</strong> — Putar kamera (level 5+)</p>
+                    <p>⌨️ <strong>R</strong> — Restart</p>
+                </div>
+                <div id="start-difficulty">
+                    <button class="diff-btn active" data-speed="easy">EASY</button>
+                    <button class="diff-btn" data-speed="normal">NORMAL</button>
+                    <button class="diff-btn" data-speed="hard">HARD</button>
+                </div>
+                <button id="start-btn">▶ MULAI MAIN</button>
+                <p class="highscore-label">Best: <span id="start-high">0</span></p>
+            </div>
+        </div>
+
+        <!-- ===== UI IN-GAME ===== -->
+        <div id="ui" class="hidden">
+            <div id="score-board">
+                <span>SKOR: <strong id="score">0</strong></span>
+                <span>BEST: <strong id="high-score">0</strong></span>
+            </div>
+            <div id="controls">
+                <button class="diff-btn active" data-speed="easy">EASY</button>
+                <button class="diff-btn" data-speed="normal">NORMAL</button>
+                <button class="diff-btn" data-speed="hard">HARD</button>
+                <button id="restart-btn">↺ RESTART</button>
+            </div>
+            <div id="perfect-label" class="hidden">PERFECT!</div>
+        </div>
+
+        <div id="hint">KLIK atau SPACE untuk menjatuhkan balok</div>
+
+        <!-- ===== LAYAR GAME OVER ===== -->
+        <div id="gameover-screen" class="hidden">
+            <h1>GAME OVER</h1>
+            <p>Skor kamu: <span id="final-score">0</span></p>
+            <p>High Score: <span id="final-high">0</span></p>
+            <button id="play-again-btn">MAIN LAGI</button>
+        </div>
+
+        <canvas id="game-canvas"></canvas>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        <script src="game.js"></script>
+    </body>
+</html>
